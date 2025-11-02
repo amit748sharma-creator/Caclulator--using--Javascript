@@ -1,0 +1,131 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* Body Styling */
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Calculator Container */
+.calculator {
+  width: 340px;
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: var(--shadow);
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.top-bar h2 {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.theme-btn {
+  background: transparent;
+  border: none;
+  color: var(--text);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+/* Display */
+.display input {
+  width: 100%;
+  height: 60px;
+  border: none;
+  outline: none;
+  text-align: right;
+  font-size: 2rem;
+  border-radius: 10px;
+  padding: 10px;
+  background: var(--display-bg);
+  color: var(--display-text);
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  height: 60px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  box-shadow: var(--btn-shadow);
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.equal {
+  background: var(--accent);
+  color: #fff;
+}
+
+.clear {
+  background: #ff4747;
+  color: #fff;
+}
+
+.delete {
+  background: #ffb703;
+  color: #111;
+}
+
+/* Hover */
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* ✨ Light Theme (default) */
+:root {
+  --bg: #f3f4f6;
+  --text: #111;
+  --display-bg: #e5e7eb;
+  --display-text: #111;
+  --btn-bg: #fff;
+  --btn-text: #111;
+  --accent: #3b82f6;
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  --btn-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 🌙 Dark Theme */
+body.dark {
+  --bg: #111827;
+  --text: #fff;
+  --display-bg: #000;
+  --display-text: #00ffcc;
+  --btn-bg: #1f2937;
+  --btn-text: #fff;
+  --accent: #00ffcc;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  --btn-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
